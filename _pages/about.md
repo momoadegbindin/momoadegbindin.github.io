@@ -25,27 +25,34 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I am an Operations Research scientist interested in optimization systems for scarce resource allocation under uncertainty. My work sits between mathematical optimization, production decision systems, and infrastructure-scale resource allocation.
+I am an Operations Research scientist and technical leader with over 15 years of combined industrial and research experience in mathematical optimization, software engineering, and large-scale decision systems. My work focuses on scarce resource allocation under uncertainty, from enterprise optimization and supply chain systems to AI infrastructure and public transportation.
 
 ## Background
 
-My interest in allocation problems started during my master’s thesis at [École Polytechnique de Montréal](https://www.polymtl.ca/), where I worked on the classic vertex coloring problem under the guidance of [Alain Hertz](https://www.gerad.ca/~alainh/) and [Martine Bellaïche](https://www.polymtl.ca/expertises/en/bellaiche-martine). Later, I spent close to a decade, in the workforce management industry, architecting and building forecasting and large-scale autoscheduling systems for real operational environments. More recently, I worked at Amazon on reinforcement-learning-based inventory replenishment policy optimization.
+My interest in allocation problems started during my master’s thesis at [École Polytechnique de Montréal](https://www.polymtl.ca/), where I worked on the classic vertex coloring problem under the guidance of [Alain Hertz](https://www.gerad.ca/~alainh/) and [Martine Bellaïche](https://www.polymtl.ca/expertises/en/bellaiche-martine). 
 
-I am currently completing a Ph.D. in Operations Research at [Cornell University](https://www.duffield.cornell.edu/orie/), advised by [Brenda Dietrich](https://www.duffield.cornell.edu/people/brenda-lynn-dietrich/) and [Jamol Pender](https://www.duffield.cornell.edu/people/jamol-j-pender/). My research focuses on Mixed Integer Programming (MIP) solvers performance variability.
+I subsequently spent several years in the workforce management industry. At Workbrain/Infor, I architected the core autoscheduling engine deployed across 40+ enterprise networks and served as technical authority across engineering, science, product, and customer-facing teams. More recently, at Amazon, I worked on reinforcement learning for inventory replenishment policy optimization.
 
-## Interests
+I hold a Ph.D. in Operations Research at [Cornell University](https://www.duffield.cornell.edu/orie/), where I was advised by [Brenda Dietrich](https://www.duffield.cornell.edu/people/brenda-lynn-dietrich/) and [Jamol Pender](https://www.duffield.cornell.edu/people/jamol-j-pender/). 
 
-- Resource allocation
-- Large-scale scheduling & Capacity planning
-- Forecasting 
-- Simulation-based policy evaluation
-- Stochastic and robust optimization
-- Reliable Mathematical programming systems
+My doctoral research originated from solver reliability challenges I encountered in industry. This led to a three-paper research program on performance variability in Mixed-Integer Programming (MIP) solvers, supported by more than $50K in computational resources. Along the way, I modified SCIP solver internals in C++ and independently proved global optimality for a previously open MIPLIB 2017 benchmark instance.
+
+
+## Research & Technical Interests
+
+- Mathematical optimization and solver reliability
+- Resource allocation and capacity planning
+- AI infrastructure and GPU workload scheduling
+- Supply chain and inventory optimization
+- Robust and stochastic optimization
+- Forecasting and simulation-based policy evaluation
+- Transportation networks and urban mobility
+- Production decision systems and architecture
 
 
 ---
 
-## Featured Project
+## Featured Projects & Research
 
 ### Compute Capacity Orchestrator  
 **[Simulation-optimization for GPU workload scheduling and AI infrastructure performance modeling](/projects/)**  
@@ -58,5 +65,11 @@ The roadmap extends the system toward topology-aware GPU orchestration, includin
 
 The project combines ideas from mathematical programming, discrete-event simulation, and production systems design.
 
+
+### Robust Transit Line Planning - Nairobi Matatu Network
+
+A robust optimization framework for reliable transit planning in data-constrained cities, developed using publicly available transportation, geographic, and demographic data. Nairobi is a starting point, with potential applicability across Africa and the broader Global South.
+
+[Read the paper](https://arxiv.org/abs/2611.37662)
 
 
